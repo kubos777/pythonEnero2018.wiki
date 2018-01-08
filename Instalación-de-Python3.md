@@ -14,7 +14,7 @@ https://www.python.org/ftp/python/3.6.4/python-3.6.4-macosx10.6.pkg
 * Haz doble click para abrirlo
 * Doble click en Python.pkg para ejecutar al instalador
 * Verifica que la instalación fue exitosa abriendo la Terminal y ejecutando el comando:
-`$ python3 --version`
+`python3 --version`
 y debe de aparecer `Python 3.4.6`
 ## Python 3 para Linux
 * **Distribuciones Debian (Ubuntu)**
