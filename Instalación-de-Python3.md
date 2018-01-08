@@ -11,8 +11,7 @@ https://www.python.org/ftp/python/3.6.4/python-3.6.4-webinstall.exe
 Ir al siguiente enlace para descargar el instalador de Python3 
 https://www.python.org/ftp/python/3.6.4/python-3.6.4-macosx10.6.pkg
 * Descarga el archivo .DMG Mac OS X 64-bit/32-bit installer
-* Haz doble click para abrirlo
-* Doble click en Python.pkg para ejecutar al instalador
+* Doble click en Python.pkg para ejecutar el instalador
 * Verifica que la instalación fue exitosa abriendo la Terminal y ejecutando el comando:
 `python3 --version`
 y debe de aparecer `Python 3.4.6`
