@@ -6,7 +6,7 @@ Ir al siguiente enlace para descargar el instalador de Python3
 https://www.python.org/ftp/python/3.6.4/python-3.6.4-webinstall.exe
 1. Descarga el archivo .EXE installer
 1. Haz doble click para abrirlo
-1. Ejecutar al instalador
+1. Ejecutar el instalador
 ## Python 3 para Mac
 Ir al siguiente enlace para descargar el instalador de Python3 
 https://www.python.org/ftp/python/3.6.4/python-3.6.4-macosx10.6.pkg
