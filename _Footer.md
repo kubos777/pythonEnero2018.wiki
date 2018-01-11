@@ -1,1 +1,1 @@
- <center>©PROTECO 2018</center>
+                                                       ©PROTECO 2018
